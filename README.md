@@ -1,57 +1,113 @@
+<!-- Header -->
 <p align="center">
-  <img src="https://img.shields.io/badge/👋_WELCOME_TO_MY_PROFILE-000000?style=for-the-badge&color=131313&labelColor=000000" alt="Welcome" />
-  <br/>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=E3B341&center=true&vCenter=true&width=600&height=50&lines=Hi+there,+I'm+Yuvaraj+Kapaka;Final-Year+CSE+Student+%40+Hyderabad;Full-Stack+Developer+%26+AI+Builder;I+ship+products+people+actually+use" alt="Typing Banner" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0d1117,50:3d2f0d,100:E3B341&text=Yuvaraj%20Kapaka&fontColor=ffffff&fontSize=56&fontAlignY=36&desc=Full-Stack%20Developer%20%C2%B7%20AI%20Builder%20%C2%B7%20Hyderabad&descSize=18&descAlignY=58&animation=fadeIn" alt="Yuvaraj Kapaka" />
 </p>
 
-# 💫 About Me
-I'm a final-year Computer Science student who builds full-stack products end to end, from the database to the deploy.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=E3B341&center=true&vCenter=true&width=620&height=40&lines=I+build+products+real+people+use;Next.js+%C2%B7+React+%C2%B7+TypeScript+%C2%B7+Python;Shipping+AI+for+Indian+users+%F0%9F%87%AE%F0%9F%87%B3;Open+to+2027+SDE+roles+%26+internships" alt="Typing intro" />
+</p>
 
-* **Building web apps for real Indian users** in English, తెలుగు and हिंदी, from small-shop marketplaces to campus platforms.
-* **Working with applied AI**: AI product photography, speech recognition, voice cloning and video dubbing pipelines.
-* **Into real-time systems and good UX**: multiplayer game engines, live order tracking, and smooth, purposeful motion design.
-* **Always shipping**: every project below is built, deployed and documented.
+<p align="center">
+  <a href="https://portfolio-two-drab-0s34tj7ryl.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-E3B341?style=for-the-badge&logo=vercel&logoColor=black" alt="Portfolio" /></a>
+  <a href="https://linkedin.com/in/yuvarajkapaka"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:yuvarajkapaka@gmail.com"><img src="https://img.shields.io/badge/Email-1f1f1f?style=for-the-badge&logo=gmail&logoColor=E3B341" alt="Email" /></a>
+  <img src="https://komarev.com/ghpvc/?username=yuvarajkapaka&style=for-the-badge&color=3d2f0d&label=PROFILE+VIEWS" alt="Profile views" />
+</p>
 
-🔭 Currently building **[DukaanShoot](https://github.com/yuvarajkapaka/DUKAANSHOOT)**, AI model photos and an online shop for small shopkeepers.<br>
-💼 Open to **internships and full-time software roles** for 2027.
-
-## 🌐 Connect
-<a href="https://portfolio-two-drab-0s34tj7ryl.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-E3B341?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Portfolio" /></a>
-<a href="https://linkedin.com/in/yuvarajkapaka"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:yuvarajkapaka@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-
-# 🚀 Featured Projects
-
-| Project | What it does | Stack | Demo |
-|---|---|---|---|
-| 🛍️ **[DukaanShoot](https://github.com/yuvarajkapaka/DUKAANSHOOT)** | Shopkeepers snap a product photo, get AI model photos, and sell it in their own online shop. | Next.js · TypeScript · Supabase | [Live ↗](https://dukaanshoot.vercel.app) |
-| 🎓 **[Campus Connect](https://github.com/yuvarajkapaka/campus-connect)** | The college notice board, online: notices, events, chats, attendance, marks and fees for students, faculty and the office. | Next.js · TypeScript | [Live ↗](https://campus-connect-9mv5.onrender.com) |
-| 🎙️ **[Telugu AI Dubbing Studio](https://github.com/yuvarajkapaka/telugu-ai-dubbing-studio)** | Dubs a video into Telugu (or 10 other Indian languages) in each speaker's own voice, keeping the background music. | React · FastAPI · Whisper · IndicF5 | — |
-| 🌙 **[NIGHTFALL](https://github.com/yuvarajkapaka/NIGHTFALL)** | Real-time multiplayer Mafia / Werewolf game played on friends' phones, with a server-authoritative engine. | TypeScript · Socket.io · Express | — |
-| 💰 **[FINOVA](https://github.com/yuvarajkapaka/FINOVAA)** | Gamified financial-literacy app with lessons, virtual trading and money-decision scenarios. | React · Vite · Express | [Live ↗](https://finovaa-five.vercel.app/) |
-| ✨ **[Motion Library](https://github.com/yuvarajkapaka/motion-library)** | Drop-in background motions, animation effects, palettes and font pairings for websites. Zero dependencies. | JavaScript | — |
-
-# 💻 Tech Stack
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
 <br/>
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
-<br/>
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io)
-<br/>
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 
-# 📊 GitHub Stats
+## 👨‍💻 About me
+
+<img align="right" width="360" src="https://github-readme-stats.shion.dev/api/top-langs/?username=yuvarajkapaka&layout=donut&langs_count=6&theme=dark&bg_color=0d1117&title_color=E3B341&text_color=c9d1d9&hide_border=true&exclude_repo=portfolio,motion-library,codealpha_tasks_event_registration" alt="Top languages" />
+
+- 🎓 Final-year **B.Tech CSE** student in Hyderabad
+- 🛠️ I build **full-stack products end to end**, from database to deploy
+- 🤖 Into **applied AI**: image generation, speech, voice cloning, dubbing
+- ⚡ Love **real-time systems** and **clean, purposeful UI**
+- 🌏 Building for **Bharat**, in English, తెలుగు and हिंदी
+- 🔭 Now building **[DukaanShoot](https://github.com/yuvarajkapaka/DUKAANSHOOT)**
+- 💼 Open to **SDE roles & internships** for 2027
+
+<br clear="right"/>
+
+## 🚀 Featured work
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🛍️ <a href="https://github.com/yuvarajkapaka/DUKAANSHOOT">DukaanShoot</a></h3>
+      Shopkeepers snap a product photo, get <b>AI model photos</b>, and sell it in their own online shop with live order tracking. Works in 3 languages.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" /> <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" />
+      <br/><br/>
+      <a href="https://dukaanshoot.vercel.app"><b>🔗 Live demo</b></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎓 <a href="https://github.com/yuvarajkapaka/campus-connect">Campus Connect</a></h3>
+      The college notice board, online: notices, events, chats, <b>attendance, marks and fees</b>, with separate views for students, faculty and the office.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" /> <img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black" />
+      <br/><br/>
+      <a href="https://campus-connect-9mv5.onrender.com"><b>🔗 Live demo</b></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎙️ <a href="https://github.com/yuvarajkapaka/telugu-ai-dubbing-studio">Telugu AI Dubbing Studio</a></h3>
+      Dubs any video into <b>Telugu and 10 other Indian languages</b>, re-voicing every speaker in their own voice and keeping the music.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/React-20232a?style=flat-square&logo=react&logoColor=61DAFB" /> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" /> <img src="https://img.shields.io/badge/Whisper-412991?style=flat-square&logo=openai&logoColor=white" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>🌙 <a href="https://github.com/yuvarajkapaka/NIGHTFALL">NIGHTFALL</a></h3>
+      A <b>real-time multiplayer</b> Mafia / Werewolf game for friends on their phones, with a server-authoritative engine and anti-cheat views.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" /> <img src="https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socketdotio" /> <img src="https://img.shields.io/badge/Express-404d59?style=flat-square&logo=express" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>💰 <a href="https://github.com/yuvarajkapaka/FINOVAA">FINOVA</a></h3>
+      A <b>gamified financial-literacy</b> app with lessons, virtual trading and money-decision scenarios.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/React-20232a?style=flat-square&logo=react&logoColor=61DAFB" /> <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" /> <img src="https://img.shields.io/badge/Express-404d59?style=flat-square&logo=express" />
+      <br/><br/>
+      <a href="https://finovaa-five.vercel.app/"><b>🔗 Live demo</b></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>✨ <a href="https://github.com/yuvarajkapaka/motion-library">Motion Library</a></h3>
+      Drop-in <b>background motions, effects, palettes and font pairings</b> for websites. Plain JavaScript, zero dependencies.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E" /> <img src="https://img.shields.io/badge/Canvas-E34F26?style=flat-square&logo=html5&logoColor=white" />
+    </td>
+  </tr>
+</table>
+
+## 🧰 Tech stack
+
 <p align="center">
-  <img height="165" src="https://github-readme-stats.shion.dev/api?username=yuvarajkapaka&theme=dark&show_icons=true&hide_border=false&title_color=E3B341&icon_color=E3B341" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.shion.dev/api/top-langs/?username=yuvarajkapaka&theme=dark&layout=compact&hide_border=false&title_color=E3B341" alt="Top languages" />
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=yuvarajkapaka&theme=dark&hide_border=false&ring=E3B341&fire=E3B341&currStreakLabel=E3B341" alt="GitHub streak" />
+  <img src="https://skillicons.dev/icons?i=js,ts,python,java,c&theme=dark" alt="Languages" /><br/><br/>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite,html,css&theme=dark" alt="Frontend" /><br/><br/>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,supabase,postgres,mongodb&theme=dark" alt="Backend" /><br/><br/>
+  <img src="https://skillicons.dev/icons?i=git,github,docker,vercel,vscode,linux&theme=dark" alt="Tools" />
 </p>
 
-### 📈 Contribution Graph
+## 📊 GitHub at a glance
+
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph-gold-gamma.vercel.app/graph?username=yuvarajkapaka&bg_color=00000000&color=E3B341&line=E3B341&point=c9d1d9&area=true&hide_border=true" alt="Activity graph" />
+  <img height="170" src="https://github-readme-stats.shion.dev/api?username=yuvarajkapaka&show_icons=true&include_all_commits=true&theme=dark&bg_color=0d1117&title_color=E3B341&icon_color=E3B341&text_color=c9d1d9&hide_border=true&rank_icon=github" alt="GitHub stats" />
+  <img height="170" src="https://streak-stats.demolab.com/?user=yuvarajkapaka&theme=dark&background=0d1117&ring=E3B341&fire=E3B341&currStreakLabel=E3B341&sideLabels=c9d1d9&dates=8b949e&hide_border=true" alt="Streak" />
 </p>
 
-<p align="center"><i>⭐️ From <a href="https://github.com/yuvarajkapaka">Yuvaraj Kapaka</a></i></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yuvarajkapaka/yuvarajkapaka/output/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yuvarajkapaka/yuvarajkapaka/output/snake-light.svg" />
+    <img width="100%" alt="Contribution snake" src="https://raw.githubusercontent.com/yuvarajkapaka/yuvarajkapaka/output/snake-dark.svg" />
+  </picture>
+</p>
+
+<!-- Footer -->
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:E3B341,50:3d2f0d,100:0d1117" alt="" />
+</p>
